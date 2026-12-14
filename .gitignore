@@ -1,0 +1,11 @@
+# Файли збірки Visual Studio
+.vs/
+Debug/
+Release/
+x64/
+*.exe
+*.obj
+*.pdb
+# Результати роботи програми
+results.txt
+results.csv
